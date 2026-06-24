@@ -2,5 +2,6 @@ Coffee
 Produce: watermelon, lemons, apple
 Salad
 Nuts
-Chocalate
+Chocolate
 Olive Oil
+Tomatos
